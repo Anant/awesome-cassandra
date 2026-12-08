@@ -108,6 +108,8 @@ This is a curated list of awesome [Cassandra](https://github.com/apache/cassandr
 - [How to install Cassandra 2 on CentOS 7 / RHEL 7](https://sharadchhetri.com/2015/04/25/how-to-install-cassandra-2-on-centos-7-rhel-7/) - Guide on how to install Cassandra on the popular linux distributions RedHat and CentOS.
 - [Cassandra Use Cases: When to use and when not to use Cassandra](https://blog.pythian.com/cassandra-use-cases/) - Practical guide for when to use and when not to use Cassandra.
 - [Cassandra Database (Guide)](https://www.instaclustr.com/education/apache-cassandra-database) - Great guide to learn about Cassandra, from Instaclustr.
+- [Apache Cassandra Lunch #43: DSBulk with sed and awk](https://anant.ai/blog/apache-cassandra-lunch-43-dsbulk-with-sed-and-awk/) - ETL between Cassandra instances with DSBulk: unload, transform with awk/sed, and load.
+- [Apache Cassandra Lunch #99: CQL Arithmetic Operators](https://anant.ai/blog/apache-cassandra-lunch-99-cql-arithmetic-operators/) - The CQL arithmetic operators added in Cassandra 4.0, including return types, casting and timestamp/duration arithmetic.
 
 <!-- - TODO:: sql v. cql-->
 <!-- - TODO:: query driven methodology -->
@@ -121,6 +123,9 @@ This is a curated list of awesome [Cassandra](https://github.com/apache/cassandr
 - [Cassandra Query Language: CQL vs SQL](https://medium.com/@alexbmeng/cassandra-query-language-cql-vs-sql-7f6ed7706b4c) - Blog post documenting similarities and differences between CQL and SQL.
 - [Real-Time Replication from MySQL to Cassandra](https://planet.mcb.guru/?p=6890) - Demonstration of migrating data from MySQL to Cassandra.
 - [Cassandra Tutorial for Beginners](https://www.guru99.com/cassandra-tutorial.html) - Lesson plan for users just starting out with Cassandra.
+- [Scylla Migrator for Cassandra Data Operations](https://anant.ai/blog/scylla-migrator-for-cassandra-data-operations/) - Using the Scylla Spark Migrator to copy data between two Cassandra clusters with Docker.
+- [Apache Cassandra Lunch #121: Migrating to Azure Managed Instance for Apache Cassandra](https://anant.ai/blog/apache-cassandra-lunch-121-migrating-to-azure-managed-instance-for-apache-cassandra/) - Compares hybrid-cluster replication, Azure Cassandra Migrator, Kafka Connect, dual-write proxy, and CDC for migrating to Azure.
+- [Apache Cassandra Lunch #55: Migrating PostgreSQL to Cassandra](https://anant.ai/blog/apache-cassandra-lunch-55-migrating-postgresql-to-cassandra/) - Relational vs Cassandra and Cassandra's query-driven modeling process.
 
 ### Cassandra Data Modeling
 
@@ -134,6 +139,7 @@ This is a curated list of awesome [Cassandra](https://github.com/apache/cassandr
 - [Cassandra Data Modeling Notes](https://miguelperez.xyz/blog/2017/2/13/cassandra-data-modeling-notes) - Simple notes on how to estimate the size of your cluster.
 - [Scalar DB](https://github.com/scalar-labs/scalardb) - Transaction library for Cassandra that makes non-ACID distributed databases/storages ACID-compliant.
 - [Cassandra Data Modeling Best Practices Guide](https://www.instaclustr.com/cassandra-data-modeling/) - Explains five Cassandra data modeling best practices.
+- [Using TableAnalyzer for Data Model Review](https://anant.ai/blog/using-tableanalyzer-for-data-model-review/) - Uses TableAnalyzer's tablestats spreadsheet to find wide partitions, tombstones, and partition, data, traffic and latency skew.
 
 <!-- - TODO: - Data Centers and Racks -->
 <!-- - TODO: - Gossip and Failure Detection -->
@@ -174,6 +180,8 @@ This is a curated list of awesome [Cassandra](https://github.com/apache/cassandr
 - [Improving Cassandra's Front Door and Backpressure](https://dzone.com/articles/improving-apache-cassandras-front-door-and-backpre) - Explore how an incoming request was processed by Cassandra before, see what they changed, and look at new relevant configuration knobs available.
 - [Cassandra Architecture](https://www.instaclustr.com/cassandra-architecture/) - High level overview of Cassandra from Instaclustr.
 - [The 10 Things I hate about Cassandra](https://blog.pythian.com/the-things-i-hate-about-apache-cassandra/) - Do you really want to use Cassandra? Learn why not to use it.
+- [Cassandra SSTables Overview](https://anant.ai/blog/cassandra-sstables-overview/) - Explains SSTable component files (Data, Index, Summary, Filter, Statistics), their role in the read and write paths and compaction, and viewing SSTables with sstabledump.
+- [Apache Cassandra Lunch #20: Cassandra Read and Write Paths](https://anant.ai/blog/apache-cassandra-lunch-20-read-and-write-paths/) - Walks through the Cassandra write path, updates and deletes, index storage, the maintenance (compaction) path, and the read path.
 
 ### Cassandra Monitoring
 
@@ -211,6 +219,8 @@ This is a curated list of awesome [Cassandra](https://github.com/apache/cassandr
 - [Cassy](https://github.com/scalar-labs/cassy) - Simple and integrated backup tool for Cassandra.
 - [Intro to CStar](https://thelastpickle.com/blog/2018/10/01/introduction-to-cstar.html) - Tutorial on how to use CStar.
 - [Medusa](https://github.com/thelastpickle/cassandra-medusa) - Cassandra backup system.
+- [Apache Cassandra Lunch #16: Cassandra Anti-entropy, Repair & Synchronization](https://anant.ai/blog/cassandra-lunch-16-anti-entropy-repair-synchronization/) - Explains hinted handoff, read repair, and nodetool repair modes (sequential, DC-parallel, partitioner-range, incremental), plus repair tools such as Reaper.
+- [Apache Cassandra Lunch #26: Cassandra Troubleshooting with Logs](https://anant.ai/blog/apache-cassandra-lunch-26-cassandra-troubleshooting-with-logs/) - Covers resource basics and log search terms for hinted handoff, dropped mutations, repair errors, wide partitions, tombstones, JVM and disk problems.
 
 <!-- - TODO:: Managing Performance -->
 <!-- - TODO:: Caching -->
@@ -293,6 +303,7 @@ This is a curated list of awesome [Cassandra](https://github.com/apache/cassandr
 - [Strapdata - Elassandra Operator for Kubernetes](https://github.com/strapdata/elassandra-operator) - The Elassandra Kubernetes Operator automates the deployment and management of Elassandra clusters deployed in multiple Kubernetes clusters.
 - [Rook.io - Cassandra on Kubernetes](https://rook.io/docs/rook/v1.4/cassandra.html) - Rook is an open source cloud-native storage orchestrator, providing the platform, framework, and support for a diverse set of storage solutions to natively integrate with cloud-native environments. They have a special operator for Cassandra amongst other providers.
 - [Kudo Cassandar Operator](https://github.com/mesosphere/kudo-cassandra-operator) - The KUDO Cassandra Operator makes it easy to deploy and manage Cassandra on Kubernetes.
+- [Apache Cassandra Lunch #93: K8ssandra on Digital Ocean](https://anant.ai/blog/k8ssandra-on-digital-ocean/) - Installing K8ssandra on DigitalOcean Kubernetes with Medusa backups, storage class and Helm values.
 
 ### Integrating with Cassandra
 
@@ -300,6 +311,8 @@ This is a curated list of awesome [Cassandra](https://github.com/apache/cassandr
 - [Docker container for Kafka - Spark streaming - Cassandra](https://github.com/Yannael/kafka-sparkstreaming-cassandra) - Dockerfile that sets up a complete streaming environment for experimenting with Kafka, Spark streaming (PySpark), and Cassandra.
 - [sample KafkaSparkCassandra](https://github.com/instaclustr/sample-KafkaSparkCassandra) - Introductory sample scala app using Apache Spark Streaming to accept data from Kafka and write a summary to Cassandra.
 - [sample Spark Cassandra with SSL](https://github.com/instaclustr/sample-SparkCassandrawithSSL) - Simple sample job illustrating the use of Spark to execute Apache Spark analytics with Cassandra with SSL connection.
+- [Presto and Cassandra](https://anant.ai/blog/presto-and-cassandra/) - Introduces Presto's Cassandra connector with a demo joining two Cassandra tables.
+- [Airflow and Cassandra: Writing to Cassandra from Airflow](https://anant.ai/blog/airflow-and-cassandra-writing-to-cassandra-from-airflow/) - Airflow ETL pipeline with Docker that stages API data in S3 and loads it into Cassandra.
 
 <!-- - TODO:: ESB -->
 <!-- - TODO:: Streaming -->
@@ -323,6 +336,8 @@ This is a curated list of awesome [Cassandra](https://github.com/apache/cassandr
 - [sample Spark Job Server Cassandra](https://github.com/instaclustr/sample-SparkJobserverCassandra) - Simple sample job illustrating the use of Spark Jobserver to execute Apache Spark analytics with Cassandra.
 - [fluxcapacitor/pipeline](https://github.com/fluxcapacitor/pipeline) - End-to-End, Real-time, Advanced Analytics Big Data Reference Pipeline using Spark, Spark SQL, Spark ML, GraphX, Spark Streaming, Kafka, NiFi, Cassandra, ElasticSearch, Redis, Tachyon, HDFS, Zeppelin, iPython/Jupyter Notebook, Tableau, Twitter Algebird.
 - [Spark + Cassandra Best Practices](https://blog.pythian.com/spark-cassandra-best-practices/) - Outlines general use cases and best practices of Spark & Cassandra together.
+- [Data Operations with Spark and Cassandra](https://anant.ai/blog/data-operations-with-spark-and-cassandra/) - Uses the Spark Cassandra Connector to read, transform, write and delete Cassandra data and move data between clusters.
+- [Apache Cassandra Lunch #65: Spark Cassandra Connector Pushdown](https://anant.ai/blog/apache-cassandra-lunch-65-spark-cassandra-connector-pushdown/) - Explains Spark predicate pushdown and the key rules that decide whether a filter is pushed down to Cassandra.
 
 #### Search / Secondary Indexes
 
@@ -330,6 +345,7 @@ This is a curated list of awesome [Cassandra](https://github.com/apache/cassandr
 - [Cassandra Lucene Index](https://github.com/Stratio/cassandra-lucene-index) - Lucene based secondary indexes for Cassandra.
 - [Elassandra](http://www.elassandra.io/) - Elassandra = Elasticsearch as a Cassandra secondary index.
 - [cassandra-trigger](https://github.com/gradeup/cassandra-trigger) - Cassandra trigger to push realtime updates to elasticsearch.
+- [Apache Cassandra Lunch #57: Using Secondary Indexes in Cassandra](https://anant.ai/blog/apache-cassandra-lunch-57-using-secondary-indexes-in-cassandra/) - How Cassandra stores secondary indexes, read/write paths, use cases, anti-patterns, limitations, and SASI.
 
 ## Databases
 
@@ -444,6 +460,7 @@ This is a curated list of awesome [Cassandra](https://github.com/apache/cassandr
 - [Instaclustr SSTable Generator](https://github.com/instaclustr/cassandra-sstable-generator) - CLI tool for programmatic generation of Cassandra SSTables.
 - [Instaclustr Exporter](https://github.com/instaclustr/cassandra-exporter) - Java agent that exports Cassandra metrics to Prometheus.
 - [Instaclustr Go Client for Instaclustr Icarus](https://github.com/instaclustr/instaclustr-icarus-go-client) - Go client for Instaclustr Icarus sidecar.
+- [Using TableAnalyzer – Anant's Tool for Analysis of Cassandra Tables](https://anant.ai/blog/using-tableanalyzer-anants-tool-for-analysis-of-cassandra-tables/) - Collects nodetool tablestats/cfstats output from all nodes and turns it into a conditionally formatted spreadsheet.
 
 ### Open Source Applications
 
