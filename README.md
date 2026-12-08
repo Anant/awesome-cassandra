@@ -403,6 +403,7 @@ This is a curated list of awesome [Cassandra](https://github.com/apache/cassandr
 - [cqlmigrate](https://github.com/sky-uk/cqlmigrate) -  Cassandra CQL migration tool. cqlmigrate is a library for performing schema migrations on a cassandra cluster.
 - [cassandra-migration-tool-java](https://github.com/smartcat-labs/cassandra-migration-tool-java) - Cassandra migration tool for java is a lightweight tool used to execute schema and data migration on Cassandra database.
 - [Cassalog](https://github.com/hawkular/cassalog) - Cassalog is a schema change management library and tool for Cassandra that can be used with applications running on the JVM.
+- [cdeploy](https://pythonhosted.org/cdeploy/) - Cdeploy is a simple tool to manage your Cassandra schema migrations in the style of dbdeploy.
 - [Web: Cassandra Calculator](https://www.ecyrd.com/cassandracalculator/) - Simple calculator to see how size / replication factor affect the system's consistency.
 - [Cassandra-web](https://avalanche123.com/cassandra-web/) - Web interface for Cassandra.
 - [CassanddraRestfulAPI](https://github.com/rohitsakala/CassandraRestfulAPI) - CassandraRestfulAPI project exposes the cassandra data tables with the help of Restful API.
